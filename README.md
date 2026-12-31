@@ -2,12 +2,10 @@
 
 **Un contrôleur USB personnalisable pour simplifier les actions du quotidien sur PC.**
 
-Keyslide est un projet personnel qui combine électronique, programmation embarquée et automatisation sur ordinateur. L'objectif est de regrouper des raccourcis clavier et des commandes de volume sur un périphérique physique, afin de gagner du temps sans quitter l'application en cours.
 
 ## Aperçu
 
-<!-- PHOTO 1 : remplace la ligne suivante par ![Vue générale du macropad](photos/vue-generale.jpg) -->
-> **📷 Photo à ajouter : vue générale du macropad assemblé**
+![Vue générale du macropad](images/image2.jpg)
 
 ## Fonctionnalités
 
@@ -25,8 +23,7 @@ Le microcontrôleur lit les 12 touches et les valeurs analogiques des potentiom�
 | Touches | Arduino Pro Micro · USB HID | Raccourcis et macros AutoHotkey |
 | Potentiomètres | Arduino Pro Micro · Liaison série | Lecture des valeurs par un script Python et réglage du volume |
 
-<!-- PHOTO 2 : remplace la ligne suivante par ![Électronique et câblage](photos/electronique.jpg) -->
-> **📷 Photo à ajouter : électronique et câblage du prototype**
+![Électronique et câblage](images/schema.png)
 
 ## Technologies utilisées
 
@@ -44,8 +41,7 @@ Le microcontrôleur lit les 12 touches et les valeurs analogiques des potentiom�
 
 Le projet couvre la chaîne complète, depuis les commandes physiques jusqu'aux actions exécutées sur l'ordinateur : programmation du microcontrôleur, communication USB, développement de scripts côté PC et conception mécanique.
 
-<!-- PHOTO 3 : remplace la ligne suivante par ![Macropad en situation d'utilisation](photos/utilisation.jpg) -->
-> **📷 Photo à ajouter : macropad en situation d'utilisation ou rendu 3D**
+![](images/image1.jpg)
 
 ## Organisation du dépôt
 
@@ -61,4 +57,4 @@ Les commandes de base sont opérationnelles. Des améliorations restent possible
 
 ---
 
-Projet personnel réalisé par **Luka Pieres**.
+-Luka PIERES-
